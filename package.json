@@ -1,0 +1,23 @@
+{
+  "name": "env-validator-lite",
+  "version": "1.0.0",
+  "description": "Validate required environment variables with types, defaults, and friendly errors.",
+  "main": "src/index.js",
+  "type": "commonjs",
+  "scripts": {
+    "test": "node --test",
+    "example": "node examples/basic.js"
+  },
+  "keywords": [
+    "env",
+    "config",
+    "validation",
+    "nodejs",
+    "dotenv"
+  ],
+  "author": "Erfan Ahmed",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}
